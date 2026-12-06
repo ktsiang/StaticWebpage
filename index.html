@@ -1,23 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-MY">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TD Lashes &amp; Beauty House | Eyelash Extensions, Nails, Hair &amp; Makeup — Subang Parade</title>
+  <title>TD Lashes &amp; Beauty House | Eyelash Extensions, Nails, Hair &amp; Makeup — Subang Parade, Subang Jaya</title>
   <meta
     name="description"
-    content="TD Lashes & Beauty House at Lot F37B, First Floor, Subang Parade (beside Parkson). Serving Kuala Lumpur, Cheras & Subang Jaya since 2015 with eyelash extensions, nail treatments, hair styling, and makeup services."
+    content="TD Lashes & Beauty House at Lot F37B, First Floor, Subang Parade (beside Parkson), Subang Jaya. Serving KL, Cheras & Subang Jaya since 2015 with eyelash extensions, gel manicure, hair styling & makeup. Open daily 10 AM – 10 PM."
   />
+  <meta name="theme-color" content="#2C211C" />
 
-  <!-- Open Graph / Social Preview -->
+  <!-- Canonical URL (Update to https://www.tdlasherbeauty.com/ once custom domain is connected) -->
+  <link rel="canonical" href="https://ktsiang.github.io/StaticWebpage/" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+
+  <!-- Open Graph / WhatsApp & Facebook Social Preview -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.tdlasherbeauty.com/" />
-  <meta property="og:title" content="TD Lashes & Beauty House | Subang Parade Beauty Salon" />
+  <meta property="og:locale" content="en_MY" />
+  <meta property="og:site_name" content="TD Lashes & Beauty House" />
+  <meta property="og:url" content="https://ktsiang.github.io/StaticWebpage/" />
+  <meta property="og:title" content="TD Lashes & Beauty House | Eyelash Extensions, Nails & Hair at Subang Parade" />
   <meta
     property="og:description"
-    content="Full-service beauty house at Subang Parade offering eyelash extensions, nail treatments, hair styling, and makeup. Open daily 10 AM – 10 PM."
+    content="Full-service beauty salon at Lot F37B, Subang Parade (beside Parkson). Eyelash extensions, gel manicure, hair styling & makeup. Open daily 10 AM – 10 PM."
   />
-  <meta property="og:image" content="images/hero-salon.jpg" />
+  <meta property="og:image" content="https://ktsiang.github.io/StaticWebpage/images/hero-salon.jpg" />
+  <meta property="og:image:width" content="1376" />
+  <meta property="og:image:height" content="768" />
+  <meta property="og:image:alt" content="TD Lashes & Beauty House boutique beauty salon at Subang Parade, Subang Jaya" />
+
+  <!-- Twitter / X Preview Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TD Lashes & Beauty House | Subang Parade Beauty Salon" />
+  <meta
+    name="twitter:description"
+    content="Eyelash extensions, gel nails, hair styling & makeup at Lot F37B, Subang Parade, Subang Jaya. Book via WhatsApp: 010-790 8865."
+  />
+  <meta name="twitter:image" content="https://ktsiang.github.io/StaticWebpage/images/hero-salon.jpg" />
 
   <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,16 +48,18 @@
 
   <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- Local Business SEO Structured Data (Malaysia) -->
+  <!-- Local Business SEO Structured Data (BeautySalon — Subang Jaya, Malaysia) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "BeautySalon",
       "name": "TD Lashes & Beauty House",
-      "url": "https://www.tdlasherbeauty.com/",
+      "url": "https://ktsiang.github.io/StaticWebpage/",
+      "image": "https://ktsiang.github.io/StaticWebpage/images/hero-salon.jpg",
       "telephone": "+60107908865",
       "email": "contactus@tdlasherbeauty.com",
       "priceRange": "RM75 - RM388",
+      "currenciesAccepted": "MYR",
       "foundingDate": "2015",
       "address": {
         "@type": "PostalAddress",
@@ -48,6 +69,19 @@
         "postalCode": "47500",
         "addressCountry": "MY"
       },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 3.0815,
+        "longitude": 101.5853
+      },
+      "areaServed": [
+        "Subang Jaya",
+        "SS 16",
+        "USJ",
+        "Petaling Jaya",
+        "Cheras",
+        "Kuala Lumpur"
+      ],
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": [
@@ -61,7 +95,103 @@
         ],
         "opens": "10:00",
         "closes": "22:00"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Beauty Salon Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Eyelash Extensions & Keratin Lash Lift"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "108",
+              "priceCurrency": "MYR"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Gel Manicure, Pedicure & Nail Art"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "78",
+              "priceCurrency": "MYR"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hair Styling, Cut, Colouring & Hair Spa"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "75",
+              "priceCurrency": "MYR"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Event, ROM & Bridal Makeup Services"
+            },
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "138",
+              "priceCurrency": "MYR"
+            }
+          }
+        ]
       }
+    }
+  </script>
+
+  <!-- FAQPage Structured Data for Google Rich Snippets -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where is TD Lashes & Beauty House located in Subang Parade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are located at Lot F37B, First Floor, Subang Parade (beside Parkson), 5 Jalan SS 16/1, SS 16, 47500 Subang Jaya, Selangor. Covered mall parking is available, and we are a short walk from the Subang Jaya LRT and KTM station."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an appointment or do you accept walk-ins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both walk-ins and advance appointments are welcome. For weekend slots, volume eyelash extensions, or bridal and event makeup, we recommend booking ahead via WhatsApp at 010-790 8865."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do eyelash extensions last in Malaysia's humid weather?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With proper aftercare, our eyelash extensions typically last 3 to 5 weeks. Avoid oil-based cleansers and steam for the first 24 hours, and book a touch-up every 2 to 3 weeks to keep your set full."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are your operating hours at Subang Parade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TD Lashes & Beauty House is open daily from Monday to Sunday, 10:00 AM to 10:00 PM, including weekends and public holidays."
+          }
+        }
+      ]
     }
   </script>
 </head>
@@ -83,6 +213,7 @@
           <li><a class="nav-link" href="#about">Our Story</a></li>
           <li><a class="nav-link" href="#gallery">Lookbook</a></li>
           <li><a class="nav-link" href="#visit">Visit Us</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
         </ul>
       </nav>
 
@@ -125,6 +256,7 @@
         <li><a class="mobile-nav__link" href="#about">Our Story</a></li>
         <li><a class="mobile-nav__link" href="#gallery">Lookbook</a></li>
         <li><a class="mobile-nav__link" href="#visit">Visit Us</a></li>
+        <li><a class="mobile-nav__link" href="#faq">FAQ</a></li>
       </ul>
       <a
         class="btn btn--whatsapp"
@@ -148,8 +280,8 @@
             Look &amp; feel <em>effortlessly</em> beautiful
           </h1>
           <p class="hero__lead">
-            The best service. The best styles. At TD Lashes &amp; Beauty House, we craft
-            flattering, contemporary looks for everyday elegance and special occasions —
+            The best service. The best styles. At TD Lashes &amp; Beauty House in Subang Parade,
+            we craft flattering, contemporary looks for everyday elegance and special occasions —
             combining eyelash extensions, nail treatments, hair styling, and makeup in one
             serene space.
           </p>
@@ -187,10 +319,17 @@
 
         <div class="hero-media">
           <div class="hero-media__frame">
-            <img
-              src="images/hero-salon.jpg"
-              alt="Sunlit luxury interior of TD Lashes & Beauty House with arched rose-gold mirrors and cream styling chairs"
-            />
+            <picture>
+              <source srcset="images/hero-salon.webp" type="image/webp" />
+              <img
+                src="images/hero-salon.jpg"
+                alt="Sunlit luxury interior of TD Lashes & Beauty House beauty salon at Subang Parade, Subang Jaya"
+                width="1376"
+                height="768"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
             <div class="hero-media__caption">
               <div>
                 <p class="hero-media__caption-title">A Full-Service Beauty Experience</p>
@@ -211,19 +350,25 @@
           <h2 class="section-title">Everything you need to <em>shine</em></h2>
           <p class="section-lead">
             Whether you prefer the latest Korean-inspired beauty trends, timeless everyday
-            polish, or red-carpet glamour for a special event, our specialists tailor every
-            detail to you.
+            polish, or red-carpet glamour for a special event, our specialists in Subang Jaya
+            tailor every detail to you.
           </p>
         </div>
 
         <div class="services-grid">
           <article class="service-card reveal">
             <div class="service-card__media">
-              <img
-                src="images/service-lashes.jpg"
-                alt="Natural wispy eyelash extensions at TD Lashes & Beauty House"
-                loading="lazy"
-              />
+              <picture>
+                <source srcset="images/service-lashes.webp" type="image/webp" />
+                <img
+                  src="images/service-lashes.jpg"
+                  alt="Natural wispy eyelash extensions in Subang Parade at TD Lashes & Beauty House"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </div>
             <div class="service-card__body">
               <div class="service-card__meta">
@@ -247,11 +392,17 @@
 
           <article class="service-card reveal">
             <div class="service-card__media">
-              <img
-                src="images/service-nails.jpg"
-                alt="Sheer milky-pink gel manicure with rose-gold French tips"
-                loading="lazy"
-              />
+              <picture>
+                <source srcset="images/service-nails.webp" type="image/webp" />
+                <img
+                  src="images/service-nails.jpg"
+                  alt="Sheer milky-pink gel manicure with rose-gold French tips in Subang Jaya"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </div>
             <div class="service-card__body">
               <div class="service-card__meta">
@@ -275,11 +426,17 @@
 
           <article class="service-card reveal">
             <div class="service-card__media">
-              <img
-                src="images/service-hair.jpg"
-                alt="Glossy softly waved dark hair styled at the salon"
-                loading="lazy"
-              />
+              <picture>
+                <source srcset="images/service-hair.webp" type="image/webp" />
+                <img
+                  src="images/service-hair.jpg"
+                  alt="Glossy softly waved hair styling at TD Lashes & Beauty House Subang Parade"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </div>
             <div class="service-card__body">
               <div class="service-card__meta">
@@ -303,11 +460,17 @@
 
           <article class="service-card reveal">
             <div class="service-card__media">
-              <img
-                src="images/service-makeup.jpg"
-                alt="Soft glam bridal and event makeup look"
-                loading="lazy"
-              />
+              <picture>
+                <source srcset="images/service-makeup.webp" type="image/webp" />
+                <img
+                  src="images/service-makeup.jpg"
+                  alt="Soft glam bridal and event makeup service in Subang Jaya, Selangor"
+                  width="1200"
+                  height="896"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </div>
             <div class="service-card__body">
               <div class="service-card__meta">
@@ -379,10 +542,30 @@
       <div class="container about-grid">
         <div class="about-media reveal">
           <div class="about-media__img">
-            <img src="images/service-lashes.jpg" alt="Precision eyelash artistry at TD Lashes & Beauty House" loading="lazy" />
+            <picture>
+              <source srcset="images/service-lashes.webp" type="image/webp" />
+              <img
+                src="images/service-lashes.jpg"
+                alt="Precision eyelash artistry at TD Lashes & Beauty House Subang Parade"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
           </div>
           <div class="about-media__img about-media__img--offset">
-            <img src="images/service-nails.jpg" alt="Manicured hands with rose-gold detail" loading="lazy" />
+            <picture>
+              <source srcset="images/service-nails.webp" type="image/webp" />
+              <img
+                src="images/service-nails.jpg"
+                alt="Manicured hands with rose-gold detail at Subang Jaya nail salon"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
           </div>
         </div>
 
@@ -432,7 +615,17 @@
             data-caption="Our Boutique Studio at Subang Parade"
             aria-label="View salon interior photo"
           >
-            <img src="images/hero-salon.jpg" alt="TD Lashes & Beauty House salon interior" loading="lazy" />
+            <picture>
+              <source srcset="images/hero-salon.webp" type="image/webp" />
+              <img
+                src="images/hero-salon.jpg"
+                alt="TD Lashes & Beauty House salon interior at Subang Parade"
+                width="1376"
+                height="768"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
             <div class="gallery-card__overlay">
               <div>
                 <p class="gallery-card__title">The Subang Parade Studio</p>
@@ -447,7 +640,17 @@
             data-caption="Wispy Natural Eyelash Extensions"
             aria-label="View eyelash extension photo"
           >
-            <img src="images/service-lashes.jpg" alt="Wispy eyelash extension finish" loading="lazy" />
+            <picture>
+              <source srcset="images/service-lashes.webp" type="image/webp" />
+              <img
+                src="images/service-lashes.jpg"
+                alt="Wispy eyelash extension finish in Subang Jaya"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
             <div class="gallery-card__overlay">
               <div>
                 <p class="gallery-card__title">Wispy Lash Artistry</p>
@@ -462,7 +665,17 @@
             data-caption="Milky-Pink & Rose-Gold Chrome French Gel Manicure"
             aria-label="View nail treatment photo"
           >
-            <img src="images/service-nails.jpg" alt="Milky-pink gel manicure with rose-gold French tips" loading="lazy" />
+            <picture>
+              <source srcset="images/service-nails.webp" type="image/webp" />
+              <img
+                src="images/service-nails.jpg"
+                alt="Milky-pink gel manicure with rose-gold French tips"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
             <div class="gallery-card__overlay">
               <div>
                 <p class="gallery-card__title">Rose-Gold French Gel</p>
@@ -477,7 +690,17 @@
             data-caption="Glossy Korean Loose Waves"
             aria-label="View hair styling photo"
           >
-            <img src="images/service-hair.jpg" alt="Glossy loose waves hair styling" loading="lazy" />
+            <picture>
+              <source srcset="images/service-hair.webp" type="image/webp" />
+              <img
+                src="images/service-hair.jpg"
+                alt="Glossy loose waves hair styling in Subang Parade"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
             <div class="gallery-card__overlay">
               <div>
                 <p class="gallery-card__title">Soft Korean Waves</p>
@@ -492,7 +715,17 @@
             data-caption="Luminous Soft Glam Event Makeup"
             aria-label="View makeup service photo"
           >
-            <img src="images/service-makeup.jpg" alt="Luminous soft glam makeup portrait" loading="lazy" />
+            <picture>
+              <source srcset="images/service-makeup.webp" type="image/webp" />
+              <img
+                src="images/service-makeup.jpg"
+                alt="Luminous soft glam makeup portrait in Subang Jaya"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
             <div class="gallery-card__overlay">
               <div>
                 <p class="gallery-card__title">Soft Glam Makeup</p>
@@ -648,6 +881,57 @@
         </div>
       </div>
     </section>
+
+    <!-- FAQ Section (Local SEO & Guest Guide) -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="kicker">Frequently Asked Questions</span>
+          <h2 class="section-title">Good to know before <em>your visit</em></h2>
+          <p class="section-lead">
+            Quick answers about getting to Subang Parade, booking appointments, and treatment care.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary class="faq-item__q">Where is TD Lashes &amp; Beauty House located in Subang Parade?</summary>
+            <p class="faq-item__a">
+              We are located at <strong>Lot F37B, First Floor, Subang Parade (beside Parkson)</strong>,
+              5 Jalan SS 16/1, SS 16, 47500 Subang Jaya, Selangor. Covered mall parking is available
+              on-site, and we are a short walk from the <strong>Subang Jaya LRT &amp; KTM</strong> station.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__q">Do I need an appointment or do you accept walk-ins?</summary>
+            <p class="faq-item__a">
+              Both walk-ins and advance appointments are welcome. For weekend slots, volume eyelash
+              extensions, or bridal and event makeup, we recommend booking ahead via WhatsApp at
+              <a href="https://wa.me/60107908865" target="_blank" rel="noopener noreferrer"><strong>010-790 8865</strong></a>
+              so your preferred stylist is reserved for you.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__q">How long do eyelash extensions last in Malaysia’s humid weather?</summary>
+            <p class="faq-item__a">
+              With proper aftercare, our eyelash extensions typically last <strong>3 to 5 weeks</strong>.
+              Avoid oil-based cleansers and steam for the first 24 hours, and schedule a quick touch-up
+              every 2 to 3 weeks to keep your lash line full and neat.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__q">What are your operating hours at Subang Parade?</summary>
+            <p class="faq-item__a">
+              We are open daily from <strong>Monday to Sunday, 10:00 AM – 10:00 PM</strong>, including
+              weekends and public holidays.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Footer -->
@@ -690,6 +974,7 @@
             <li><a href="#about">Our Story</a></li>
             <li><a href="#gallery">Lookbook</a></li>
             <li><a href="#visit">Visit Subang Parade</a></li>
+            <li><a href="#faq">FAQ</a></li>
           </ul>
         </div>
 

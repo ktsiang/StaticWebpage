@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update to https://www.tdlasherbeauty.com/sitemap.xml once your custom domain is connected
+Sitemap: https://ktsiang.github.io/StaticWebpage/sitemap.xml
